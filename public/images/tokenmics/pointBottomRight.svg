@@ -1,0 +1,10 @@
+<svg width="32" height="67" viewBox="0 0 32 67" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M30.2741 67H32V66H30.7259L12.5 44.8114V12.5002H11.5V45.1891L30.2741 67Z" fill="white"/>
+<path d="M5.3327 22H1.99937V18.6667" stroke="#6CEBB5"/>
+<path d="M18.6667 22H22V18.6667" stroke="#6CEBB5"/>
+<path d="M5.3327 2H1.99937V5.33333" stroke="#6CEBB5"/>
+<path d="M18.6667 2H22V5.33333" stroke="#6CEBB5"/>
+<rect x="18.4992" y="18.4995" width="13" height="13" transform="rotate(-180 18.4992 18.4995)" fill="#191919" stroke="white"/>
+<path opacity="0.5" d="M5.49969 18.5L18.4997 5.5" stroke="white" stroke-width="1.5"/>
+<path opacity="0.5" d="M17.9995 18L5.49951 5.5" stroke="white" stroke-width="1.5"/>
+</svg>

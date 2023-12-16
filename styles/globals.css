@@ -1,0 +1,100 @@
+html,
+body {
+  padding: 0;
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen,
+    Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
+  height: 100%;
+  background-color: #000000;
+  overflow: hidden;
+}
+
+
+#__next {
+ height: 100%;
+}
+
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@media (prefers-color-scheme: dark) {
+  html {
+    color-scheme: dark;
+  }
+  body {
+    color: white;
+    background: black;
+  }
+}
+
+@font-face {
+  font-family: "NostromoRegular";
+  src: url("/fonts/NostromoRegular/NostromoRegular-Black.otf") format("truetype");
+  font-weight: 900;
+}
+
+
+@font-face {
+  font-family: "NostromoRegular";
+  src: url("/fonts/NostromoRegular/NostromoRegular-Bold.otf") format("truetype");
+  font-weight: 700;
+}
+
+
+
+@font-face {
+  font-family: "NostromoRegular";
+  src: url("/fonts/NostromoRegular/NostromoRegular-Heavy.otf") format("truetype");
+  font-weight: 900;
+}
+
+
+@font-face {
+  font-family: "NostromoRegular";
+  src: url("/fonts/NostromoRegular/NostromoRegular-Light.otf") format("truetype");
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: "NostromoRegular";
+  src: url("/fonts/NostromoRegular/NostromoRegular-Medium.otf") format("truetype");
+  font-weight: 500;
+}
+
+
+@font-face {
+  font-family: "Mohave";
+  src: url("/fonts/Mohave/Mohave-Bold.ttf") format("truetype");
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "Mohave";
+  src: url("/fonts/Mohave/Mohave-Light.ttf") format("truetype");
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: "Mohave";
+  src: url("/fonts/Mohave/Mohave-Medium.ttf") format("truetype");
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Mohave";
+  src: url("/fonts/Mohave/Mohave-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Mohave";
+  src: url("/fonts/Mohave/Mohave-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+}
