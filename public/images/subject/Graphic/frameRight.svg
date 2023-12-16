@@ -1,0 +1,22 @@
+<svg width="26" height="16" viewBox="0 0 26 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_320_904" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="26" height="16">
+<rect width="26" height="16" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask0_320_904)">
+<g filter="url(#filter0_d_320_904)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M22 13V8H2L12 13H22ZM26 8H24V13H26V8Z" fill="#6CEBB5"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_320_904" x="-2" y="4" width="32" height="13" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.423529 0 0 0 0 0.921569 0 0 0 0 0.709804 0 0 0 0.6 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_320_904"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_320_904" result="shape"/>
+</filter>
+</defs>
+</svg>
